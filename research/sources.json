@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "鉄板焼 BF",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "",
+      "火曜日の営業時間": "",
+      "水曜日の営業時間": "",
+      "木曜日の営業時間": "",
+      "金曜日の営業時間": "",
+      "土曜日の営業時間": ""
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=11764968926858364019"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=11764968926858364019",
+    "https://teppanyaki-bf.com/",
+    "https://teppanyaki-bf.com/open/",
+    "https://www.hotpepper.jp/strJ003498649/"
+  ],
+  "photoSource": {
+    "folder": "1bapKp992tQVzE2hAIadJK_zgXizF3phe",
+    "hero": {
+      "driveId": "1lNOA71ZFdMK7lwWSMXJ31Br2lA98zBg5",
+      "title": "IMG_0126.JPG",
+      "width": 830,
+      "height": 550
+    },
+    "detail": {
+      "driveId": "1fdbUndUAcca9MMoeRw_4rjPTNmo_a87H",
+      "title": "IMG_0127.JPG",
+      "width": 830,
+      "height": 550
+    }
+  },
+  "omissions": [
+    "保存料・化学調味料不使用など投稿の断定は今回確認不足のため省略。",
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "Google CSVは全曜日の時間欄が空白。公式openページで17〜23時・L.O.22時・日休を確認し補完。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
